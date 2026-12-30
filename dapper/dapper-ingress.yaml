@@ -28,3 +28,13 @@ spec:
                 name: dapper
                 port:
                   number: 8000
+    - host: dapper
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: dapper
+                port:
+                  number: 8000
